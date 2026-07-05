@@ -1,0 +1,23 @@
+Company IT & Security Policy
+
+1. Password Requirements
+All company accounts must use passwords that are at least 12 characters long and include
+a mix of uppercase letters, lowercase letters, numbers, and symbols. Passwords must be
+changed every 90 days.
+
+2. VPN Usage
+Employees working remotely must connect to company systems via the approved VPN client
+at all times. VPN credentials must not be shared with anyone, including other employees.
+
+3. Software Installation
+Employees may not install unapproved third-party software on company-issued devices.
+Requests for new software must be submitted to the IT helpdesk for review.
+
+4. Data Handling
+Confidential company data must not be stored on personal devices or personal cloud
+storage accounts. All confidential files should be stored in the approved company
+document management system.
+
+5. Device Loss or Theft
+Any lost or stolen company device must be reported to IT within 2 hours of discovery
+so that remote wipe procedures can be initiated.
